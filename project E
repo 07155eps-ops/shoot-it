@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Browser FPS — Advanced</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="hud top">
+    <div class="brand">🎯 Browser FPS</div>
+    <div class="stats">
+      <span id="health">HP: 100</span>
+      <span id="ammo">Ammo: 12 / 36</span>
+      <span id="score">Score: 0</span>
+      <span id="wave">Wave: 1</span>
+      <span id="weapon">Wapen: Pistool</span>
+    </div>
+  </div>
+
+  <div class="crosshair"><div></div><div></div><div></div><div></div></div>
+
+  <div class="center-prompt" id="prompt">
+    Klik om te starten<br><small>1/2/3 wapens • WASD bewegen • Muis kijken • Klik schieten • R herladen</small>
+  </div>
+
+  <canvas id="game"></canvas>
+
+  <div class="hud bottom">
+    <button id="lockBtn" class="btn">Start / Lock</button>
+    <button id="pauseBtn" class="btn">Pauze</button>
+  </div>
+
+  <!-- Three.js -->
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/examples/js/controls/PointerLockControls.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
